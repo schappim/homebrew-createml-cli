@@ -1,9 +1,9 @@
 class CreatemlCli < Formula
   desc "Train Core ML models from the command line"
   homepage "https://github.com/schappim/createml-cli"
-  url "https://github.com/schappim/createml-cli/releases/download/v1.0.0/createml-1.0.0-macos.tar.gz"
-  sha256 "48d44e364fcdaf096753356f4e98a495dd85fb43d534db295c91d5feb42b65ca"
-  version "1.0.0"
+  url "https://github.com/schappim/createml-cli/releases/download/v1.1.0/createml-1.1.0-macos.tar.gz"
+  sha256 "848eb29ab433279193b8596c3b42e809505ed51984a8498b0a8f7ee631b65e96"
+  version "1.1.0"
   license "MIT"
 
   depends_on :macos
